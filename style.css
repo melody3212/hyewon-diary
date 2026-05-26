@@ -1,0 +1,175 @@
+body {
+  font-family: sans-serif;
+  text-align: center;
+  padding: 80px;
+}
+
+#status {
+  font-size: 32px;
+  color: #888;
+}
+
+#status.success {
+  color: #2e7d32;
+}
+
+#project-id {
+  color: #555;
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+form {
+  margin: 16px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 320px;
+}
+
+input {
+  padding: 8px;
+  font-size: 14px;
+}
+
+button {
+  padding: 8px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+h2 {
+  margin-top: 24px;
+  font-size: 18px;
+}
+
+#google-login-btn {
+  background: #fff;
+  border: 1px solid #ccc;
+  padding: 10px 16px;
+  font-size: 14px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+#google-login-btn::before {
+  content: "G";
+  color: #4285f4;
+  font-weight: bold;
+}
+
+#diary-form {
+  margin: 16px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 400px;
+}
+#diary-form textarea {
+  padding: 8px;
+  font-size: 14px;
+  resize: vertical;
+}
+#diary-list {
+  margin: 16px auto;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.diary-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 12px;
+  background: #e5edff;
+  text-align: left;
+}
+.diary-card h3 {
+  margin: 0 0 8px 0;
+  font-size: 16px;
+}
+.diary-card .meta {
+  font-size: 12px;
+  color: #888;
+  margin-top: 8px;
+}
+.diary-card .actions {
+  margin-top: 8px;
+  display: flex;
+  gap: 8px;
+}
+.diary-card button {
+  padding: 4px 10px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.photo-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 8px 0;
+}
+.photo-section label {
+  font-size: 13px;
+  color: #666;
+}
+#photo-preview {
+  max-width: 100%;
+  max-height: 200px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  object-fit: cover;
+}
+.diary-card img.diary-photo {
+  max-width: 100%;
+  border-radius: 8px;
+  margin: 8px 0;
+}
+.impressions-hint {
+  font-size: 13px;
+  color: #888;
+  margin: 4px 0 12px 0;
+}
+#impression-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 400px;
+  margin: 12px auto;
+}
+#impression-form textarea {
+  padding: 8px;
+  font-size: 14px;
+  resize: vertical;
+}
+#impression-list {
+  margin: 16px auto;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.impression-card {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 12px;
+  background: #fff8e1;
+  text-align: left;
+}
+.impression-card .text {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+.impression-card .from {
+  font-size: 12px;
+  color: #888;
+}
+.impression-card .delete-btn {
+  margin-top: 8px;
+  padding: 4px 10px;
+  font-size: 12px;
+  cursor: pointer;
+}
